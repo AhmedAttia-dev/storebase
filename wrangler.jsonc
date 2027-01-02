@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "storebase",
+  "compatibility_date": "2027-01-02",
+  "main": "worker.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "STORE_KV",
+      "id": "c852d1e5ca464b5e88050ebbfb9b3497"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
